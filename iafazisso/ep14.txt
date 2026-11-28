@@ -1,0 +1,14 @@
+TITULO: A IA que traduz 200 idiomas, até os raros
+DESCRICAO:
+O modelo NLLB-200 (Meta), descrito na revista Nature em 2024, traduz entre 200 idiomas, incluindo muitos com poucos textos disponíveis. Nos testes (FLORES-101), a qualidade (BLEU) melhorou em média 44% frente aos sistemas anteriores, e mais de 70% em algumas línguas africanas e indianas. Editores da Wikipédia usam a tecnologia para traduzir artigos. Limites: faltam dados de qualidade para essas línguas e traduções automáticas podem errar ou inventar conteúdo.
+
+Fontes:
+- Meta AI, "No Language Left Behind: NLLB-200": https://ai.meta.com/blog/nllb-200-high-quality-machine-translation/
+- NLLB Team, Nature (2024), "Scaling neural machine translation to 200 languages": https://www.nature.com/articles/s41586-024-07335-x
+
+Narração com voz sintética (IA).
+Se inscreve que o Bit mostra outra coisa que a IA já faz amanhã.
+#shorts #traducao #inteligenciaartificial
+TAGS: inteligência artificial, IA, tradução, idiomas, NLLB, Meta, línguas raras, Wikipédia, ciência, o que a IA faz
+CATEGORIA: Ciência e tecnologia
+PUBLISH_AT: 2026-12-06T20:05:00-03:00
