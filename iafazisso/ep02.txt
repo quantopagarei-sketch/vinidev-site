@@ -1,0 +1,14 @@
+TITULO: A IA que prevê o formato das proteínas
+DESCRICAO:
+O AlphaFold, da DeepMind, prevê a estrutura 3D de proteínas a partir da sequência. O prêmio Nobel de Química de 2024 foi para Demis Hassabis e John Jumper (predição de estruturas) e David Baker (design de proteínas). O banco de dados já tem mais de 200 milhões de estruturas previstas, mas elas são previsões: os detalhes pedem confirmação experimental.
+
+Fontes:
+- EMBL, "AlphaFold wins Nobel Prize in Chemistry 2024": https://www.embl.org/news/science-technology/alphafold-wins-nobel-prize-chemistry-2024/
+- Nature Methods (2023), avaliação de previsões do AlphaFold frente a dados experimentais: https://www.nature.com/articles/s41592-023-02087-4
+
+Narração com voz sintética (IA).
+Se inscreve que o Bit mostra outra coisa que a IA já faz amanhã.
+#shorts #inteligenciaartificial #ciencia
+TAGS: inteligência artificial, IA, AlphaFold, proteínas, Nobel de Química, biologia, ciência, tecnologia, curiosidades, o que a IA faz
+CATEGORIA: Ciência e tecnologia
+PUBLISH_AT: 2026-11-30T20:05:00-03:00
