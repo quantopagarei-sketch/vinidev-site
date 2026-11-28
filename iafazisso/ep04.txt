@@ -1,0 +1,14 @@
+TITULO: A IA que prevê o tempo em menos de um minuto
+DESCRICAO:
+O Graph Cast (DeepMind), publicado na revista Science em 2023, faz previsões globais para 10 dias em menos de um minuto, em uma única máquina com TPU. Superou o sistema de referência HRES em mais de 90% de 1.380 medidas de teste. O estudo comparou o modelo com um sistema específico e ele aprende com dados históricos.
+
+Fontes:
+- Google DeepMind, "GraphCast: AI model for faster and more accurate global weather forecasting": https://deepmind.google/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/
+- Science (2023), "Learning skillful medium-range global weather forecasting"
+
+Narração com voz sintética (IA).
+Se inscreve que o Bit mostra outra coisa que a IA já faz amanhã.
+#shorts #previsaodotempo #inteligenciaartificial
+TAGS: inteligência artificial, IA, previsão do tempo, GraphCast, meteorologia, clima, furacão, ciência, tecnologia, o que a IA faz
+CATEGORIA: Ciência e tecnologia
+PUBLISH_AT: 2026-12-01T20:05:00-03:00

@@ -1,0 +1,14 @@
+TITULO: A IA que recriou os cantos perdidos de Rembrandt
+DESCRICAO:
+Em 2021, o Rijksmuseum, em Amsterdã, usou uma rede neural treinada nas cores e pinceladas de Rembrandt, mais uma cópia pequena feita na mesma época, para recriar as faixas cortadas de A Ronda Noturna (cortada cerca de 70 anos depois de pintada). As partes novas são recriações impressas, não obra de Rembrandt.
+
+Fontes:
+- NPR, "Rembrandt's huge 'Night Watch' gets bigger thanks to AI" (23/6/2021): https://www.npr.org/2021/06/23/1009381774/rembrandts-huge-night-watch-gets-bigger-thanks-to-ai
+- Smithsonian Magazine, "Lost edges of Rembrandt's Night Watch are restored using artificial intelligence"
+
+Narração com voz sintética (IA).
+Se inscreve que o Bit mostra outra coisa que a IA já faz amanhã.
+#shorts #arte #inteligenciaartificial
+TAGS: inteligência artificial, IA, Rembrandt, Ronda Noturna, Rijksmuseum, arte, restauração, pintura, curiosidades, o que a IA faz
+CATEGORIA: Ciência e tecnologia
+PUBLISH_AT: 2026-12-03T13:05:00-03:00

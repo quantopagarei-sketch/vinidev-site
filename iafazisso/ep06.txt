@@ -1,0 +1,13 @@
+TITULO: A IA que validou 301 planetas em dados antigos
+DESCRICAO:
+O ExoMiner, rede neural da NASA (Ames), validou 301 novos exoplanetas em candidatos do telescópio Kepler que nunca tinham sido validados, elevando o total de planetas validados para cerca de 4.870 (anúncio de 22/11/2021). Atenção: "validar" é uma estimativa estatística, diferente de "confirmar", e nenhum deles deve ser parecido com a Terra.
+
+Fonte:
+- NASA/JPL, "New Deep Learning Method Adds 301 Planets to Kepler's Total Count": https://www.jpl.nasa.gov/news/new-deep-learning-method-adds-301-planets-to-keplers-total-count
+
+Narração com voz sintética (IA).
+Se inscreve que o Bit mostra outra coisa que a IA já faz amanhã.
+#shorts #exoplanetas #inteligenciaartificial
+TAGS: inteligência artificial, IA, exoplanetas, NASA, Kepler, ExoMiner, astronomia, espaço, ciência, o que a IA faz
+CATEGORIA: Ciência e tecnologia
+PUBLISH_AT: 2026-12-02T20:05:00-03:00

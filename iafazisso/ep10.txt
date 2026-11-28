@@ -1,0 +1,14 @@
+TITULO: O app que reconhece pássaros pelo canto
+DESCRICAO:
+O BirdNET, do Laboratório de Ornitologia da Universidade Cornell, usa uma rede neural convolucional para identificar aves pelo som: o usuário grava o canto no celular, o sistema analisa o espectrograma e devolve a espécie com um nível de confiança. O app gratuito identifica mais de 3 mil espécies (dado de 2022), mas os autores afirmam que a precisão nunca será perfeita e varia por espécie.
+
+Fontes:
+- Cornell Chronicle, "AI-powered BirdNET app makes citizen science easier" (28/6/2022): https://news.cornell.edu/stories/2022/06/ai-powered-birdnet-app-makes-citizen-science-easier
+- Wood et al. (2022), PLoS Biology 20(6): e3001670, "The machine learning-powered BirdNET App reduces barriers to global bird research by enabling citizen science participation".
+
+Narração com voz sintética (IA).
+Se inscreve que o Bit mostra outra coisa que a IA já faz amanhã.
+#shorts #passaros #inteligenciaartificial
+TAGS: inteligência artificial, IA, BirdNET, pássaros, canto de aves, ornitologia, natureza, ciência, curiosidades, o que a IA faz
+CATEGORIA: Ciência e tecnologia
+PUBLISH_AT: 2026-12-04T20:05:00-03:00

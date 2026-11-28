@@ -1,0 +1,15 @@
+TITULO: IA ajudando a ler mamografias: o que se sabe
+DESCRICAO:
+Em um grande estudo randomizado na Suécia (MASAI), com mais de 100 mil mulheres, a leitura de mamografias com apoio de IA reduziu em 44% o trabalho de leitura dos radiologistas, sem perda de detecção de câncer no rastreio. Os radiologistas continuaram lendo todos os exames; os autores afirmam que o estudo não apoia substituir profissionais de saúde por IA.
+
+Fontes:
+- eCancer, "AI-supported mammography screening results in fewer aggressive and advanced breast cancers" (resultados completos do estudo MASAI): https://ecancer.org/en/news/27721-ai-supported-mammography-screening-results-in-fewer-aggressive-and-advanced-breast-cancers-finds-full-results-from-first-randomised-controlled-trial
+- The Lancet Oncology (2023), resultados intermediários do ensaio MASAI.
+
+Conteúdo educativo, não é recomendação médica. Exames devem sempre ser avaliados por profissionais de saúde.
+Narração com voz sintética (IA).
+Se inscreve que o Bit mostra outra coisa que a IA já faz amanhã.
+#shorts #saude #inteligenciaartificial
+TAGS: inteligência artificial, IA, mamografia, saúde, radiologia, câncer de mama, apoio ao médico, ciência, tecnologia, o que a IA faz
+CATEGORIA: Ciência e tecnologia
+PUBLISH_AT: 2026-12-02T13:05:00-03:00

@@ -1,0 +1,15 @@
+TITULO: A IA que controlou plasma dentro de um reator
+DESCRICAO:
+Em 2022, pesquisadores da DeepMind e do Swiss Plasma Center (EPFL) mostraram, na revista Nature, uma rede neural treinada em simulador que controlou as 19 bobinas magnéticas do reator experimental TCV e criou formas de plasma inéditas, incluindo dois plasmas simultâneos. É pesquisa de laboratório: o TCV sustenta um experimento de plasma por até cerca de 3 segundos e precisa de cerca de 15 minutos para reiniciar.
+
+Fontes:
+- EPFL, "EPFL and DeepMind use AI to control plasmas for nuclear fusion" (16/2/2022): https://actu.epfl.ch/news/epfl-and-deepmind-use-ai-to-control-plasmas-for-nu
+- Google DeepMind, "Accelerating fusion science through learned plasma control": https://deepmind.google/blog/accelerating-fusion-science-through-learned-plasma-control/
+- Degrave et al., Nature 602, 414-419 (2022).
+
+Narração com voz sintética (IA).
+Se inscreve que o Bit mostra outra coisa que a IA já faz amanhã.
+#shorts #fusaonuclear #inteligenciaartificial
+TAGS: inteligência artificial, IA, fusão nuclear, plasma, tokamak, DeepMind, EPFL, energia, ciência, o que a IA faz
+CATEGORIA: Ciência e tecnologia
+PUBLISH_AT: 2026-12-05T20:05:00-03:00
